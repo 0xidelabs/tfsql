@@ -1,0 +1,11 @@
+[package]
+name = "tfq-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tfq-loader = { workspace = true }
+gluesql = { workspace = true }
+serde_json = { workspace = true }
+futures = { workspace = true }
+anyhow = { workspace = true }

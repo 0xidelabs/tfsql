@@ -1,0 +1,14 @@
+[package]
+name = "tfq-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "tfq"
+path = "src/main.rs"
+
+[dependencies]
+tfq-loader = { workspace = true }
+tfq-engine = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
