@@ -1,6 +1,19 @@
-[package]
-name = "tfsql"
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
+[workspace.dependencies]
+gluesql = { version = "0.21", default-features = false, features = ["gluesql_memory_storage"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+futures = "0.3"
+anyhow = "1"
+
+# internal crates, so members can write `tfq-loader = { workspace = true }`
+tfq-loader = { path = "crates/tfq-loader" }
+tfq-engine = { path = "crates/tfq-engine" }
